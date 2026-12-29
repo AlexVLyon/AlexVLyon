@@ -4,5 +4,5 @@ I build web apps with code and stuff. I also like game mods
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./stack-dark.svg">
-  <img src="./stack-light.svg" width="234" height="24" alt="TypeScript, React, Node.js, PostgreSQL, C and IoT">
+  <img src="./stack-light.svg" width="360" alt="TypeScript, React, Node.js, PostgreSQL, C, IoT, echo sounding, satellite technology and cybersecurity">
 </picture>
