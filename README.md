@@ -1,3 +1,3 @@
-## Hi, I'm Alex
+## Hei hei
 
-I build web apps with TypeScript, React, Next.js and PostgreSQL. I also write game mods and experiment with computer vision.
+I build web apps with code and stuff. I also like game mods
