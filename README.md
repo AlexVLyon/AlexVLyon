@@ -1,6 +1,6 @@
 ## Hei hei
 
-I build web apps with code and stuff. I also like game mods
+I like to build things with code and other stuff. I also like game mods. Currently working as a software developer
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./stack-nine-dark.svg">
